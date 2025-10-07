@@ -1,0 +1,22 @@
+.app-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: "Arial", sans-serif;
+  }
+  
+  h1 {
+    color: #663399;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 15px;
+  }
+  
